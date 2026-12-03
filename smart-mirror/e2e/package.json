@@ -1,0 +1,17 @@
+{
+  "name": "smart-mirror-e2e",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser end-to-end tests (Playwright + Chromium synthetic camera)",
+  "scripts": {
+    "test": "node run.mjs",
+    "install-browsers": "playwright install chromium"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  },
+  "dependencies": {
+    "smart-mirror": "file:.."
+  }
+}

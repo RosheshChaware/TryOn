@@ -1,0 +1,713 @@
+{
+  "categories": [
+    {
+      "slug": "t-shirts",
+      "label": "T-Shirts"
+    },
+    {
+      "slug": "shirts",
+      "label": "Shirts"
+    },
+    {
+      "slug": "jeans",
+      "label": "Jeans"
+    },
+    {
+      "slug": "trousers",
+      "label": "Trousers"
+    },
+    {
+      "slug": "jackets",
+      "label": "Jackets"
+    },
+    {
+      "slug": "hoodies",
+      "label": "Hoodies"
+    },
+    {
+      "slug": "traditional-wear",
+      "label": "Traditional Wear"
+    }
+  ],
+  "products": [
+    {
+      "id": "essential-crew-tee-red",
+      "name": "Essential Crew Tee",
+      "category": "t-shirts",
+      "price": {
+        "amount": 799,
+        "currency": "INR"
+      },
+      "description": "Soft cotton jersey in a bright scarlet red with a clean crew neck and short, slightly dropped sleeves.",
+      "colors": [
+        "Red"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/essential-crew-tee-red.webp",
+      "tryOn": {
+        "prompt": "Substitute the current top with a plain bright red cotton crew-neck t-shirt with short dropped sleeves, relaxed boxy fit, smooth matte jersey fabric, no logos or prints",
+        "referenceImage": "/media/products/essential-crew-tee-red-ref.jpg",
+        "model3d": "/media/models/essential-crew-tee-red.glb"
+      },
+      "tags": [
+        "basics",
+        "cotton"
+      ]
+    },
+    {
+      "id": "boxy-tee-olive",
+      "name": "Boxy Oversized Tee",
+      "category": "t-shirts",
+      "price": {
+        "amount": 999,
+        "currency": "INR"
+      },
+      "description": "Olive green jersey with a slightly scooped crew neck, longer body and relaxed oversized fit.",
+      "colors": [
+        "Olive"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/boxy-tee-olive.webp",
+      "tryOn": {
+        "prompt": "Substitute the current top with a plain olive green oversized cotton t-shirt, short sleeves, slightly scooped crew neck, long relaxed body, soft matte jersey, no prints",
+        "referenceImage": "/media/products/boxy-tee-olive-ref.jpg",
+        "model3d": "/media/models/boxy-tee-olive.glb"
+      },
+      "tags": [
+        "oversized",
+        "streetwear"
+      ]
+    },
+    {
+      "id": "striped-tee-mocha",
+      "name": "Striped Cotton Tee",
+      "category": "t-shirts",
+      "price": {
+        "amount": 1199,
+        "currency": "INR"
+      },
+      "description": "Fine-knit cotton tee with even mocha-brown and ecru horizontal stripes and a narrow ribbed neckline.",
+      "colors": [
+        "Mocha",
+        "Ecru"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/striped-tee-mocha.webp",
+      "tryOn": {
+        "prompt": "Substitute the current top with a short-sleeve cotton t-shirt with even horizontal mocha brown and ecru stripes, narrow ribbed crew neck, regular straight fit",
+        "referenceImage": "/media/products/striped-tee-mocha-ref.jpg",
+        "model3d": "/media/models/striped-tee-mocha.glb"
+      },
+      "tags": [
+        "stripes",
+        "classic"
+      ]
+    },
+    {
+      "id": "polo-shirt-red",
+      "name": "Classic Pocket Polo",
+      "category": "t-shirts",
+      "price": {
+        "amount": 1399,
+        "currency": "INR"
+      },
+      "description": "Bright red breathable cotton pique polo shirt with a fold-over collar, three-button placket and left chest pocket.",
+      "colors": [
+        "Red"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/polo-shirt-red.webp",
+      "tryOn": {
+        "prompt": "Substitute the current top with a bright red cotton pique polo shirt, fold-over collar, three-button front placket, left chest pocket, short sleeves, regular fit",
+        "referenceImage": "/media/products/polo-shirt-red-ref.jpg",
+        "model3d": "/media/models/polo-shirt-red.glb"
+      },
+      "tags": [
+        "polo",
+        "cotton",
+        "short-sleeve",
+        "pocket"
+      ]
+    },
+    {
+      "id": "oxford-shirt-sky",
+      "name": "Oxford Shirt",
+      "category": "shirts",
+      "price": {
+        "amount": 1799,
+        "currency": "INR"
+      },
+      "description": "Light sky-blue cotton shirt with a point collar, buttoned cuffs and a clean, regular fit.",
+      "colors": [
+        "Sky Blue"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/oxford-shirt-sky.webp",
+      "tryOn": {
+        "prompt": "Substitute the current top with a light sky blue long-sleeve cotton shirt with point collar, full button front, buttoned cuffs, regular fit, crisp smooth fabric",
+        "referenceImage": "/media/products/oxford-shirt-sky-ref.jpg",
+        "model3d": "/media/models/oxford-shirt-sky.glb"
+      },
+      "tags": [
+        "formal",
+        "cotton"
+      ]
+    },
+    {
+      "id": "dress-shirt-pearl",
+      "name": "Classic Dress Shirt",
+      "category": "shirts",
+      "price": {
+        "amount": 1999,
+        "currency": "INR"
+      },
+      "description": "Pearl-grey long-sleeve dress shirt with a spread collar, chest pocket and curved hem.",
+      "colors": [
+        "Pearl Grey"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/dress-shirt-pearl.webp",
+      "tryOn": {
+        "prompt": "Substitute the current top with a pale pearl grey long-sleeve dress shirt with spread collar, full button front, single chest pocket, curved hem, relaxed regular fit",
+        "referenceImage": "/media/products/dress-shirt-pearl-ref.jpg",
+        "model3d": "/media/models/dress-shirt-pearl.glb"
+      },
+      "tags": [
+        "formal",
+        "office"
+      ]
+    },
+    {
+      "id": "flannel-check-shirt",
+      "name": "Brushed Flannel Check",
+      "category": "shirts",
+      "price": {
+        "amount": 1999,
+        "currency": "INR"
+      },
+      "description": "Soft brushed cotton flannel in a red and bottle-green tartan check with two chest pockets.",
+      "colors": [
+        "Red",
+        "Green"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/flannel-check-shirt.webp",
+      "tryOn": {
+        "prompt": "Substitute the current top with a red and dark green tartan check flannel shirt, long sleeves, point collar, button front, two flap chest pockets, regular fit",
+        "referenceImage": "/media/products/flannel-check-shirt-ref.jpg",
+        "model3d": "/media/models/flannel-check-shirt.glb"
+      },
+      "tags": [
+        "check",
+        "winter"
+      ]
+    },
+    {
+      "id": "cotton-shirt-white",
+      "name": "White Contrast-Button Shirt",
+      "category": "shirts",
+      "price": {
+        "amount": 2099,
+        "currency": "INR"
+      },
+      "description": "Crisp white long-sleeve cotton button-down shirt with contrast black buttons, spread collar, left chest pocket and rolled cuffs.",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/cotton-shirt-white.webp",
+      "tryOn": {
+        "prompt": "Substitute the current top with a crisp white long-sleeve cotton shirt with contrast black buttons, spread collar, single left chest pocket, rolled buttoned cuffs, curved hem",
+        "referenceImage": "/media/products/cotton-shirt-white-ref.jpg",
+        "model3d": "/media/models/cotton-shirt-white.glb"
+      },
+      "tags": [
+        "formal",
+        "cotton",
+        "contrast-buttons",
+        "pocket"
+      ]
+    },
+    {
+      "id": "slim-jeans-indigo",
+      "name": "Slim Tapered Jeans",
+      "category": "jeans",
+      "price": {
+        "amount": 2499,
+        "currency": "INR"
+      },
+      "description": "Dark rinse indigo stretch denim with a slim, tapered leg and five-pocket styling.",
+      "colors": [
+        "Indigo"
+      ],
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "image": "/media/products/slim-jeans-indigo.webp",
+      "tryOn": {
+        "prompt": "Substitute the current pants with dark rinse indigo slim tapered jeans, five-pocket styling, stretch denim, clean even wash, full length to the ankle",
+        "referenceImage": "/media/products/slim-jeans-indigo-ref.jpg",
+        "model3d": "/media/models/slim-jeans-indigo.glb"
+      },
+      "tags": [
+        "denim",
+        "stretch"
+      ]
+    },
+    {
+      "id": "skinny-jeans-light",
+      "name": "Light Wash Skinny Jeans",
+      "category": "jeans",
+      "price": {
+        "amount": 2299,
+        "currency": "INR"
+      },
+      "description": "Light blue faded skinny jeans with soft whiskering at the knee and a raw cropped hem.",
+      "colors": [
+        "Light Blue"
+      ],
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "image": "/media/products/skinny-jeans-light.webp",
+      "tryOn": {
+        "prompt": "Substitute the current pants with light blue faded skinny jeans with soft whiskering at the knees, raw frayed cropped hem, stretch denim, five-pocket styling",
+        "referenceImage": "/media/products/skinny-jeans-light-ref.jpg",
+        "model3d": "/media/models/skinny-jeans-light.glb"
+      },
+      "tags": [
+        "denim",
+        "faded"
+      ]
+    },
+    {
+      "id": "black-skinny-jeans",
+      "name": "Washed Black Skinny Jeans",
+      "category": "jeans",
+      "price": {
+        "amount": 2299,
+        "currency": "INR"
+      },
+      "description": "Washed charcoal-black stretch denim with a skinny leg and zip details at the ankle.",
+      "colors": [
+        "Washed Black"
+      ],
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "image": "/media/products/black-skinny-jeans.webp",
+      "tryOn": {
+        "prompt": "Substitute the current pants with washed charcoal black skinny jeans with faded thighs, small zips at the ankles, stretch denim, five-pocket styling, full length",
+        "referenceImage": "/media/products/black-skinny-jeans-ref.jpg",
+        "model3d": "/media/models/black-skinny-jeans.glb"
+      },
+      "tags": [
+        "denim",
+        "black"
+      ]
+    },
+    {
+      "id": "chino-stone",
+      "name": "Straight Chino",
+      "category": "trousers",
+      "price": {
+        "amount": 1899,
+        "currency": "INR"
+      },
+      "description": "Stone-coloured cotton twill chino with a mid rise, slant pockets and a straight leg.",
+      "colors": [
+        "Stone"
+      ],
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "image": "/media/products/chino-stone.webp",
+      "tryOn": {
+        "prompt": "Substitute the current pants with stone beige cotton twill chino trousers with mid rise, slant front pockets, belt loops, straight relaxed leg, full length",
+        "referenceImage": "/media/products/chino-stone-ref.jpg",
+        "model3d": "/media/models/chino-stone.glb"
+      },
+      "tags": [
+        "smart casual"
+      ]
+    },
+    {
+      "id": "formal-trouser-grey",
+      "name": "Straight Formal Trouser",
+      "category": "trousers",
+      "price": {
+        "amount": 2499,
+        "currency": "INR"
+      },
+      "description": "Light grey smooth-weave trouser with a high waist, front crease and straight leg.",
+      "colors": [
+        "Light Grey"
+      ],
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "image": "/media/products/formal-trouser-grey.webp",
+      "tryOn": {
+        "prompt": "Substitute the current pants with light grey smooth formal trousers with high waist, sharp front crease, straight full-length leg, clean tailored finish",
+        "referenceImage": "/media/products/formal-trouser-grey-ref.jpg",
+        "model3d": "/media/models/formal-trouser-grey.glb"
+      },
+      "tags": [
+        "formal",
+        "tailored"
+      ]
+    },
+    {
+      "id": "cargo-jogger-navy",
+      "name": "Cuffed Cargo Jogger",
+      "category": "trousers",
+      "price": {
+        "amount": 2199,
+        "currency": "INR"
+      },
+      "description": "Dark navy lightweight cotton jogger with drawstring waist, side cargo pockets and elastic cuffs.",
+      "colors": [
+        "Navy"
+      ],
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "image": "/media/products/cargo-jogger-navy.webp",
+      "tryOn": {
+        "prompt": "Substitute the current pants with dark navy lightweight cotton jogger pants with drawstring elastic waist, side cargo pockets, tapered leg, elasticated ankle cuffs",
+        "referenceImage": "/media/products/cargo-jogger-navy-ref.jpg",
+        "model3d": "/media/models/cargo-jogger-navy.glb"
+      },
+      "tags": [
+        "utility",
+        "streetwear"
+      ]
+    },
+    {
+      "id": "denim-jacket-indigo",
+      "name": "Asymmetric Denim Jacket",
+      "category": "jackets",
+      "price": {
+        "amount": 3299,
+        "currency": "INR"
+      },
+      "description": "Dark indigo denim jacket with an asymmetric front zip, wide collar and fitted, cropped body.",
+      "colors": [
+        "Indigo"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/denim-jacket-indigo.webp",
+      "tryOn": {
+        "prompt": "Add a dark indigo denim jacket with asymmetric diagonal front zip, wide collar, long sleeves, fitted cropped length, worn open over the person's current top",
+        "referenceImage": "/media/products/denim-jacket-indigo-ref.jpg",
+        "model3d": "/media/models/denim-jacket-indigo.glb"
+      },
+      "tags": [
+        "denim",
+        "layering"
+      ]
+    },
+    {
+      "id": "bomber-jacket-black",
+      "name": "Faux Leather Bomber",
+      "category": "jackets",
+      "price": {
+        "amount": 3999,
+        "currency": "INR"
+      },
+      "description": "Black faux-leather bomber with a stand collar, centre zip and ribbed cuffs and hem.",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/bomber-jacket-black.webp",
+      "tryOn": {
+        "prompt": "Add a black smooth faux leather bomber jacket with stand collar, centre zip, slanted pockets, ribbed knit cuffs and hem, over the person's current top",
+        "referenceImage": "/media/products/bomber-jacket-black-ref.jpg",
+        "model3d": "/media/models/bomber-jacket-black.glb"
+      },
+      "tags": [
+        "bomber",
+        "leather-look"
+      ]
+    },
+    {
+      "id": "utility-jacket-charcoal",
+      "name": "Zip Utility Jacket",
+      "category": "jackets",
+      "price": {
+        "amount": 3499,
+        "currency": "INR"
+      },
+      "description": "Charcoal lightweight utility jacket with a high zip collar, chest pocket and flap hip pockets.",
+      "colors": [
+        "Charcoal"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/utility-jacket-charcoal.webp",
+      "tryOn": {
+        "prompt": "Add a charcoal grey lightweight utility jacket with high zip collar, full front zip, chest pocket, flap hip pockets, relaxed fit, over the person's current top",
+        "referenceImage": "/media/products/utility-jacket-charcoal-ref.jpg",
+        "model3d": "/media/models/utility-jacket-charcoal.glb"
+      },
+      "tags": [
+        "utility",
+        "layering"
+      ]
+    },
+    {
+      "id": "fleece-hoodie-grey",
+      "name": "Pullover Hoodie with Contrast Trim",
+      "category": "hoodies",
+      "price": {
+        "amount": 1999,
+        "currency": "INR"
+      },
+      "description": "Charcoal-grey pullover hoodie with light grey drawcords and a striped ribbed hem and cuffs.",
+      "colors": [
+        "Charcoal Grey"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/fleece-hoodie-grey.webp",
+      "tryOn": {
+        "prompt": "Substitute the current top with a charcoal grey pullover hoodie with hood, light grey drawcords, kangaroo pocket, striped light grey ribbed hem and cuffs, relaxed fit",
+        "referenceImage": "/media/products/fleece-hoodie-grey-ref.jpg",
+        "model3d": "/media/models/fleece-hoodie-grey.glb"
+      },
+      "tags": [
+        "fleece",
+        "basics"
+      ]
+    },
+    {
+      "id": "pullover-hoodie-navy",
+      "name": "Essential Pullover Hoodie",
+      "category": "hoodies",
+      "price": {
+        "amount": 1899,
+        "currency": "INR"
+      },
+      "description": "Navy brushed-back fleece pullover hoodie with a roomy hood and ribbed cuffs and hem.",
+      "colors": [
+        "Navy"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/pullover-hoodie-navy.webp",
+      "tryOn": {
+        "prompt": "Substitute the current top with a plain navy blue fleece pullover hoodie with roomy hood, no drawcords, ribbed cuffs and hem, relaxed oversized fit, no logos",
+        "referenceImage": "/media/products/pullover-hoodie-navy-ref.jpg",
+        "model3d": "/media/models/pullover-hoodie-navy.glb"
+      },
+      "tags": [
+        "fleece",
+        "oversized"
+      ]
+    },
+    {
+      "id": "zip-hoodie-white",
+      "name": "Full-Zip Fleece Hoodie",
+      "category": "hoodies",
+      "price": {
+        "amount": 2299,
+        "currency": "INR"
+      },
+      "description": "Soft white textured fleece hoodie with a full front zip and relaxed fit.",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/zip-hoodie-white.webp",
+      "tryOn": {
+        "prompt": "Substitute the current top with a soft white textured fleece full-zip hoodie with hood, long sleeves, front zip, relaxed fit, plain with no logos, worn zipped up",
+        "referenceImage": "/media/products/zip-hoodie-white-ref.jpg",
+        "model3d": "/media/models/zip-hoodie-white.glb"
+      },
+      "tags": [
+        "zip",
+        "fleece"
+      ]
+    },
+    {
+      "id": "cotton-kurta-white",
+      "name": "Chikankari Cotton Kurta",
+      "category": "traditional-wear",
+      "price": {
+        "amount": 2499,
+        "currency": "INR"
+      },
+      "description": "White cotton kurta with tonal chikankari embroidery and a mandarin collar.",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/cotton-kurta-white.svg",
+      "tryOn": {
+        "prompt": "Substitute the current top with a long white cotton kurta reaching the knees, mandarin collar, short button placket, delicate white chikankari floral embroidery on the chest, straight fit",
+        "referenceImage": null,
+        "model3d": "/media/models/cotton-kurta-white.glb"
+      },
+      "tags": [
+        "kurta",
+        "festive"
+      ]
+    },
+    {
+      "id": "silk-kurta-maroon",
+      "name": "Silk Blend Festive Kurta",
+      "category": "traditional-wear",
+      "price": {
+        "amount": 3999,
+        "currency": "INR"
+      },
+      "description": "Rich maroon silk blend with gold-toned buttons for festive occasions.",
+      "colors": [
+        "Maroon"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/silk-kurta-maroon.svg",
+      "tryOn": {
+        "prompt": "Substitute the current top with a knee-length deep maroon silk blend kurta, mandarin collar, gold-toned buttons on the placket, subtle sheen, long sleeves, straight festive fit",
+        "referenceImage": null,
+        "model3d": "/media/models/silk-kurta-maroon.glb"
+      },
+      "tags": [
+        "kurta",
+        "silk",
+        "festive"
+      ]
+    },
+    {
+      "id": "nehru-jacket-teal",
+      "name": "Nehru Jacket",
+      "category": "traditional-wear",
+      "price": {
+        "amount": 3499,
+        "currency": "INR"
+      },
+      "description": "Sleeveless teal jacquard bandhgala-style jacket to layer over a kurta.",
+      "colors": [
+        "Teal"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/media/products/nehru-jacket-teal.svg",
+      "tryOn": {
+        "prompt": "Add a sleeveless teal jacquard Nehru jacket over the person's current top, mandarin band collar, buttoned front with small gold buttons, welt pockets, hip length, fitted",
+        "referenceImage": null,
+        "model3d": "/media/models/nehru-jacket-teal.glb"
+      },
+      "tags": [
+        "layering",
+        "festive"
+      ]
+    }
+  ]
+}

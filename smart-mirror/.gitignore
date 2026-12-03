@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Builds
+frontend/dist/
+
+# Secrets — never commit real keys
+.env
+.env.*
+!.env.example
+
+# Test output
+e2e/screenshots/
+e2e/test-results/
+coverage/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+
+# Copied from node_modules by frontend/scripts/copy-mediapipe.mjs
+frontend/public/mediapipe/
+e2e/.cache/

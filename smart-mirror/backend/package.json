@@ -1,0 +1,40 @@
+{
+  "name": "smart-mirror-backend",
+  "version": "0.1.0",
+  "description": "Smart Mirror kiosk API: catalogue and local configuration",
+  "main": "src/server.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test",
+    "generate:art": "node scripts/generate-product-art.mjs",
+    "start:kiosk": "node src/server.js --kiosk",
+    "images:import": "node scripts/import-product-image.mjs",
+    "images:check": "node scripts/check-product-images.mjs",
+    "models:import": "node scripts/import-product-model.mjs",
+    "models:check": "node scripts/check-product-models.mjs",
+    "models:generate": "node scripts/generate-base-glbs.mjs"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "smart-mirror": "file:..",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5",
+    "supertest": "^7.3.2"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": "^22.22.2 || >=24.15.0"
+  }
+}

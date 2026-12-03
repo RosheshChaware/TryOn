@@ -1,0 +1,11 @@
+# Consistent line endings on Windows and Linux/macOS checkouts
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+*.webp binary
+*.wasm binary
+*.tflite binary
+*.data binary
+*.binarypb binary
